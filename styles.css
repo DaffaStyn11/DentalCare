@@ -1,0 +1,61 @@
+body{
+    margin: 0;
+}
+header{
+    background: linear-gradient(to top, #FFFFFF 0%, #bedffb 0%, #73baf5 50%, #387EC4 100%);
+    padding: 0 10px;
+}
+.nav-1{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+}
+nav ul{
+    display: flex;
+    flex-direction: row;
+    list-style: none;
+    gap: 50px;
+}
+nav li a{
+    text-decoration: none;
+    color: #ffff;
+}
+.btn{
+    background-color: #0844DD;
+    color: #FFFAFA;
+    padding: 12px 20px ;
+    border-radius: 20px;
+    border-style: hidden;
+}
+.nav-1 img{
+    width: auto;
+    height: 90px;
+    margin-top: 10px;
+}
+.nav-desc-1{
+    display: flex;
+    flex-direction:column;
+    justify-content: center;
+    background: url('Vector.png') no-repeat center; 
+    background-size: contain; 
+    height: 400px;
+}
+.nav-desc-1 .desc1 span{
+    color: #FFFFFF;
+    display: block;
+    font-size: 36px;
+}
+.nav-desc-1 .desc2 span{
+    font-size: 20px;
+    display: block;
+}
+.nav-2{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+}
+.nav-desc-2 img{
+    height: 450px;
+    width:auto ;
+}
