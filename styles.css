@@ -60,19 +60,61 @@ nav li a{
     width:auto ;
 }
 
-section{
+.desc-sec-1{
     display: flex;
     flex-direction:row;
     justify-content:space-around;
     padding: 60px 10px;
+    background: url(Vectorgigi.png) no-repeat;
+    background-position: 20px 0px;
 }
 
 .desc-tentang-kami-2 img{
-    height: 300px;
+    height: 400px;
     width: auto;
 }
 .tentang-kami-2 {
-    max-width: 300px; 
+    max-width: 400px; 
     line-height: 1.6; 
     text-align: justify;
+    font-size: 24px;
+}
+.tentang-kami-1{
+    color: #377DC3;
+    font-size: 40px;
+    font-weight: bold;
+}
+.desc-tentang-kami-1{
+    margin-left: 100px;
+}
+
+.desc-sec-2{
+    display: flex;
+    background: #377DC3;
+    flex-direction: row;
+    justify-content: space-around;
+}
+.desc-tabel{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    border-style:solid;
+    border-radius: 10px;
+    border-color: #FFFFFF;
+    padding: 0px 150px;
+    margin: 30px 0px;
+}
+.desc-pasien-1{
+    font-size: 40px;
+    color: #FFFFFF;
+    justify-items: center;
+    font-weight: bolder;
+    margin: 0;
+}
+.desc-pasien-2{
+    font-size: 20px;
+    justify-items: center;
+    margin: 5px 0 0 0;
 }
