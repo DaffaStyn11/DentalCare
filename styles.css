@@ -61,28 +61,18 @@ nav li a{
 }
 
 section{
-    width: 100%;
-}
-
-.desc-tk{
     display: flex;
     flex-direction:row;
-    justify-content:space-between;
-    width: 100%;
-}
-.desc-tentang-kami-1, 
-.desc-tentang-kami-2 {
-    flex: 1; /* Atau bisa width 50% */
+    justify-content:space-around;
+    padding: 60px 10px;
 }
 
-
-/* .desc-tentang-kami-2 img{
-    height: 350px;
+.desc-tentang-kami-2 img{
+    height: 300px;
     width: auto;
-    margin-right: 200;
-} */
-.desc-tentang-kami-2 img {
-    max-width: 100%; /* Pastikan tidak melebihi parent */
-    height: auto; /* Jaga proporsi */
 }
-
+.tentang-kami-2 {
+    max-width: 300px; 
+    line-height: 1.6; 
+    text-align: justify;
+}
