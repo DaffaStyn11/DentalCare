@@ -165,29 +165,32 @@ nav li a {
     justify-content: space-around;
 }
 
-.desc-tabel-gigi-1{
+.desc-tabel-gigi-1 {
     padding: 40px 60px;
     background-color: #FFFFFF;
     color: #2947A9;
     font-weight: 500;
 }
 
-.desc-tabel-gigi-2{
+.desc-tabel-gigi-2 {
     background-color: #2947A9;
     padding: 40px 60px;
     color: #FFFFFF;
-    font-weight:500;
+    font-weight: 500;
 }
-.desc-tabel-gigi-1 img{
+
+.desc-tabel-gigi-1 img {
     display: flex;
     justify-content: center;
     margin: auto;
 }
-.desc-tabel-gigi-2 img{
+
+.desc-tabel-gigi-2 img {
     display: flex;
     justify-content: center;
     margin: auto;
 }
+
 .gallery {
     display: flex;
     flex-direction: column;
@@ -214,4 +217,110 @@ nav li a {
 
 .tall {
     grid-row: span 2;
+}
+
+/* buat janji */
+.buat-janji {
+    background-color: #F8F8F8;
+    padding: 2em 40px;
+}
+
+.desc-buat-janji {
+    text-align: center;
+    color: #016DFF;
+    font-size: 36px;
+    font-weight: bold;
+}
+
+.desc-buat-janji span {
+    color: #0c0c0c;
+}
+
+.desc-buat-janji2 {
+    display: grid;
+    grid-template-columns: auto auto;
+    gap: 20px;
+}
+
+.buat-janji-input {
+    display: flex;
+    flex-direction: column;
+}
+
+.btn-container {
+    display: flex;
+    justify-content: flex-end;
+}
+
+.btn-buat-janji {
+    padding: 10px 12px;
+    margin: 10px 0;
+    background-color: #0D6EFD;
+    color: #ffffff;
+    border-style: hidden;
+}
+
+input {
+    padding: 10px 5px;
+}
+
+.keluhan {
+    grid-row: span 2;
+}
+
+.keluhan textarea {
+    min-height: 100px;
+    resize: vertical;
+    padding: 10px 5px;
+}
+
+/* footer */
+.footer {
+    display: flex;
+    flex-direction: row;
+    background: linear-gradient(to bottom, #67C3F3 0%, #2B9AFF 51%, #3A90F3 76%, #4492F7 88%, #478CF1 100%);
+    padding: 80px 40px;
+    gap: 100px;
+    color: #ffffff;
+}
+
+.footer-left {
+    display: flex;
+    flex-direction: row;
+    max-width: 50%;
+}
+
+.footer-info {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    width: 100%;
+    max-width: 600px;
+}
+
+.footer-info p {
+    display: flex;
+    width: 100%;
+    font-size: 16px;
+}
+
+.footer-info span {
+    font-weight: bold;
+    min-width: 100px;
+    display: inline-block;
+}
+
+.footer-info p:last-child {
+    border-bottom: none;
+}
+
+.footer-social {
+    display: flex;
+    flex-direction: column;
+    padding-left: 50px;
+}
+
+.social-icons {
+    display: flex;
+    gap: 20px;
 }
