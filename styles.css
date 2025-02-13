@@ -1,143 +1,172 @@
-body{
+body {
     margin: 0;
 }
-header{
+
+header {
     background: linear-gradient(to top, #FFFFFF 0%, #bedffb 0%, #73baf5 50%, #387EC4 100%);
     padding: 0 10px;
 }
-.nav-1{
+
+.nav-1 {
     display: flex;
     flex-direction: row;
     justify-content: space-around;
     align-items: center;
 }
-nav ul{
+
+nav ul {
     display: flex;
     flex-direction: row;
     list-style: none;
     gap: 50px;
 }
-nav li a{
+
+nav li a {
     text-decoration: none;
     color: #ffff;
 }
-.btn{
+
+.btn {
     background-color: #0844DD;
     color: #FFFAFA;
-    padding: 12px 20px ;
+    padding: 12px 20px;
     border-radius: 20px;
     border-style: hidden;
 }
-.nav-1 img{
+
+.nav-1 img {
     width: auto;
     height: 90px;
     margin-top: 10px;
 }
-.nav-desc-1{
+
+.nav-desc-1 {
     display: flex;
-    flex-direction:column;
+    flex-direction: column;
     justify-content: center;
-    background: url('Vector.png') no-repeat center; 
-    background-size: contain; 
+    background: url('Vector.png') no-repeat center;
+    background-size: contain;
     height: 400px;
 }
-.nav-desc-1 .desc1 span{
+
+.nav-desc-1 .desc1 span {
     color: #FFFFFF;
     display: block;
     font-size: 36px;
 }
-.nav-desc-1 .desc2 span{
+
+.nav-desc-1 .desc2 span {
     font-size: 20px;
     display: block;
 }
-.nav-2{
+
+.nav-2 {
     display: flex;
     flex-direction: row;
     justify-content: space-around;
 }
-.nav-desc-2 img{
+
+.nav-desc-2 img {
     height: 450px;
-    width:auto ;
+    width: auto;
 }
 
-.desc-sec-1{
+.desc-sec-1 {
     display: flex;
-    flex-direction:row;
-    justify-content:space-around;
+    flex-direction: row;
+    justify-content: space-around;
     padding: 60px 10px;
     background: url(Vectorgigi.png) no-repeat;
     background-position: 20px 0px;
 }
 
-.desc-tentang-kami-2 img{
+.desc-tentang-kami-2 img {
     height: 400px;
     width: auto;
 }
+
 .tentang-kami-2 {
-    max-width: 400px; 
-    line-height: 1.6; 
+    max-width: 400px;
+    line-height: 1.6;
     text-align: justify;
     font-size: 24px;
 }
-.tentang-kami-1{
+
+.tentang-kami-1 {
     color: #377DC3;
     font-size: 40px;
     font-weight: bold;
 }
-.desc-tentang-kami-1{
+
+.desc-tentang-kami-1 {
     margin-left: 100px;
 }
 
-.desc-sec-2{
+.desc-sec-2 {
     display: flex;
     background: #377DC3;
     flex-direction: row;
     justify-content: center;
-    /* justify-content: space-around; */
-    /* justify-content: space-between; */
-    gap: 30px; /* Tambahkan jarak antar elemen */
-    padding: 20px; /* Tambahkan padding agar lebih rapi */
+    gap: 30px;
+    /* Tambahkan jarak antar elemen */
+    padding: 20px;
+    /* Tambahkan padding agar lebih rapi */
 }
-.desc-tabel{
+
+.desc-tabel {
     display: flex;
     justify-content: center;
     flex-direction: column;
     align-items: center;
     text-align: center;
-    border-style:solid;
+    border-style: solid;
     border-radius: 10px;
     border-color: #FFFFFF;
     padding: 0px 120px;
     margin: 30px 0px;
 }
-.desc-pasien-1{
+
+.desc-pasien-1 {
     font-size: 40px;
     color: #FFFFFF;
     justify-items: center;
     font-weight: bolder;
     margin: 0;
 }
-.desc-pasien-2{
+
+.desc-pasien-2 {
     font-size: 20px;
     justify-items: center;
     margin: 5px 0 0 0;
 }
-.desc-sec-3{
+
+.desc-sec-3 {
     display: flex;
     background: #F6F8F7;
-    flex-direction: row;
-    justify-content:space-around;
-}
-.desc-tabel-2{
-    display: flex;
-    flex-direction:column;
-}
-.desc-layanan{
-    display:flex;
-    flex-direction: row;
+    flex-direction: column;
+    justify-content: space-around;
 }
 
-.desc-gigi{
+.desc-tabel-2 {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.desc-layanan {
+    text-align: center;
+    font-size: 36px;
+font-weight: bold;
+}
+
+.desc-gigi {
     display: flex;
     justify-content: space-around;
+}
+
+.desc-tabel-gigi{
+    background-color: #2947A9;
+    color: #FFFFFF;
+    padding: 40px;
 }
