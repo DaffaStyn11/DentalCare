@@ -157,7 +157,7 @@ nav li a {
 .desc-layanan {
     text-align: center;
     font-size: 36px;
-font-weight: bold;
+    font-weight: bold;
 }
 
 .desc-gigi {
@@ -165,8 +165,26 @@ font-weight: bold;
     justify-content: space-around;
 }
 
-.desc-tabel-gigi{
+.desc-tabel-gigi-1{
+    padding: 40px 60px;
+    background-color: #FFFFFF;
+    color: #2947A9;
+    font-weight: 500;
+}
+
+.desc-tabel-gigi-2{
     background-color: #2947A9;
+    padding: 40px 60px;
     color: #FFFFFF;
-    padding: 40px;
+    font-weight:500;
+}
+.desc-tabel-gigi-1 img{
+    display: flex;
+    justify-content: center;
+    margin: auto;
+}
+.desc-tabel-gigi-2 img{
+    display: flex;
+    justify-content: center;
+    margin: auto;
 }
