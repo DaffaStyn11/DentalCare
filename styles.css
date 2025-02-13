@@ -188,3 +188,30 @@ nav li a {
     justify-content: center;
     margin: auto;
 }
+.gallery {
+    display: flex;
+    flex-direction: column;
+}
+
+.desc-gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 8px;
+    padding: 20px;
+    margin: 30px 20px;
+}
+
+.desc-gallery img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.wide {
+    grid-column: span 2;
+}
+
+.tall {
+    grid-row: span 2;
+}
