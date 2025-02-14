@@ -34,6 +34,15 @@ nav li a {
     border-style: hidden;
 }
 
+.btn:hover {
+    background-color: #0538ba;
+    color: #FFFAFA;
+    padding: 12px 20px;
+    border-radius: 20px;
+    border-style: hidden;
+    font-weight: bold;
+}
+
 .nav-1 img {
     width: auto;
     height: 90px;
