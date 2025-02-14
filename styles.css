@@ -77,12 +77,14 @@ nav li a {
     justify-content: space-around;
     padding: 60px 10px;
     background: url(Vectorgigi.png) no-repeat;
-    background-position: 20px 0px;
+    background-position: 20px 20px;
+    background-size: 170px;
 }
 
 .desc-tentang-kami-2 img {
-    height: 400px;
+    height: 330px;
     width: auto;
+    margin: 20px 0;
 }
 
 .tentang-kami-2 {
@@ -108,9 +110,7 @@ nav li a {
     flex-direction: row;
     justify-content: center;
     gap: 30px;
-    /* Tambahkan jarak antar elemen */
     padding: 20px;
-    /* Tambahkan padding agar lebih rapi */
 }
 
 .desc-sec-2 {
@@ -119,16 +119,8 @@ nav li a {
     flex-direction: row;
     justify-content: center;
     gap: 30px;
-    /* Tambahkan jarak antar elemen */
     padding: 20px;
-    /* Tambahkan padding agar lebih rapi */
 }
-
-/* .back{
-    display: flex;
-    flex-direction: row;
-    background: linear-gradient(to top, #FFFFFF 0%, #bedffb 0%, #73baf5 50%, #387EC4 100%);
-} */
 
 .desc-tabel {
     display: flex;
@@ -139,7 +131,7 @@ nav li a {
     border-style: solid;
     border-radius: 10px;
     border-color: #FFFFFF;
-    padding: 0px 120px;
+    padding: 10px 100px;
     margin: 30px 0px;
     background: linear-gradient(to top, #FFFFFF 0%, #bedffb 0%, #73baf5 10%, #387EC4 75%);
 }
@@ -163,7 +155,6 @@ nav li a {
     background: #F6F8F7;
     flex-direction: column;
     justify-content: space-around;
-    padding: 50px 0;
 }
 
 .desc-tabel-2 {
@@ -210,38 +201,6 @@ nav li a {
     margin: auto;
 }
 
-
-/* .desc-artikel {
-    text-align: center;
-    font-size: 36px;
-    font-weight: bold;
-}
-
-.desc-tabel-3 {
-    display: flex;
-    flex-direction: row;
-    justify-content: space-around;
-    align-items: center;
-}
-
-.desc-artikel-gigi {
-    display: flex;
-    justify-content: space-around;
-}
-
-.desc-tabel-artikel-1{
-    padding: 40px 60px;
-    background-color: #FFFFFF;
-    color: #000;
-    font-weight: 500;
-}
-
-.desc-tabel-artikel-1 img{
-    display: flex;
-    justify-content: center;
-    margin: auto;
-} */
-
 .desc-sec-4 {
     display: flex;
     background: #FFFFFF;
@@ -256,12 +215,6 @@ nav li a {
     justify-content: space-around;
     align-items: center;
     gap: 20px;
-}
-
-.desc-artikel {
-    text-align: center;
-    font-size: 36px;
-    font-weight: bold;
 }
 
 .desc-tabel-artikel {
@@ -312,9 +265,9 @@ nav li a {
 .desc-gallery {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-    gap: 8px;
+    gap: 10px;
     padding: 20px;
-    margin: 30px 20px;
+    margin: 40px 50px;
 }
 
 .desc-gallery img {
@@ -392,8 +345,7 @@ input {
     display: flex;
     flex-direction: row;
     background: linear-gradient(to bottom, #67C3F3 0%, #2B9AFF 51%, #3A90F3 76%, #4492F7 88%, #478CF1 100%);
-    padding: 80px 40px;
-    gap: 100px;
+    gap: 50px;
     color: #ffffff;
 }
 
@@ -401,6 +353,7 @@ input {
     display: flex;
     flex-direction: row;
     max-width: 50%;
+    margin : 50px 0;
 }
 
 .footer-info {
@@ -430,10 +383,40 @@ input {
 .footer-social {
     display: flex;
     flex-direction: column;
-    padding-left: 50px;
+    margin : 50px 0;
 }
 
 .social-icons {
     display: flex;
     gap: 20px;
+}
+.footer-element{
+    display: flex;
+    align-items: flex-start;
+}
+.footer-element2{
+    display: flex;
+    align-items: flex-end;
+    margin: 0 0 0 200px;
+}
+.footer-element img, .footer-element2 img{
+    width: 70px;
+    height: 70px;
+} 
+@media (min-width: 1366px) and (max-width: 1920px) {
+    .desc-gallery {
+        grid-template-columns: repeat(4, 1fr); 
+    }
+}
+
+@media (max-width: 768px) {
+    .desc-gallery {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 480px) {
+    .desc-gallery {
+        grid-template-columns: repeat(1, 1fr);
+    }
 }
