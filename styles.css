@@ -306,6 +306,7 @@ nav li a {
 .gallery {
     display: flex;
     flex-direction: column;
+    background: #FFFFFF;
 }
 
 .desc-gallery {
