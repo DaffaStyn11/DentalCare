@@ -186,25 +186,27 @@ nav li a {
     justify-content: space-around;
 }
 
-.desc-tabel-gigi-1{
+.desc-tabel-gigi-1 {
     padding: 40px 60px;
     background-color: #FFFFFF;
     color: #2947A9;
     font-weight: 500;
 }
 
-.desc-tabel-gigi-2{
+.desc-tabel-gigi-2 {
     background-color: #2947A9;
     padding: 40px 60px;
     color: #FFFFFF;
-    font-weight:500;
+    font-weight: 500;
 }
-.desc-tabel-gigi-1 img{
+
+.desc-tabel-gigi-1 img {
     display: flex;
     justify-content: center;
     margin: auto;
 }
-.desc-tabel-gigi-2 img{
+
+.desc-tabel-gigi-2 img {
     display: flex;
     justify-content: center;
     margin: auto;
@@ -362,7 +364,7 @@ input {
     display: flex;
     flex-direction: row;
     max-width: 50%;
-    margin : 50px 0;
+    margin: 50px 0;
 }
 
 .footer-info {
@@ -392,29 +394,69 @@ input {
 .footer-social {
     display: flex;
     flex-direction: column;
-    margin : 50px 0;
+    margin: 50px 0;
 }
 
 .social-icons {
     display: flex;
     gap: 20px;
 }
-.footer-element{
+
+.footer-element {
     display: flex;
     align-items: flex-start;
 }
-.footer-element2{
+
+.footer-element2 {
     display: flex;
     align-items: flex-end;
     margin: 0 0 0 200px;
 }
-.footer-element img, .footer-element2 img{
+
+.footer-element img,
+.footer-element2 img {
     width: 70px;
     height: 70px;
-} 
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(50px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.animate {
+    opacity: 0;
+    animation: fadeIn 1s forwards;
+    transition: opacity 1s ease-out;
+}
+
+.desc-tabel-gigi-1,
+.desc-tabel-gigi-2,
+.desc-tabel-artikel {
+    opacity: 0;
+}
+
+.desc-gallery img {
+    transform: scale(1);
+    transition: transform 0.3s ease, z-index 0s ease;
+    z-index: 1;
+}
+
+.desc-gallery img:hover {
+    transform: scale(1.2);
+    z-index: 2;
+}
+
 @media (min-width: 1366px) and (max-width: 1920px) {
     .desc-gallery {
-        grid-template-columns: repeat(4, 1fr); 
+        grid-template-columns: repeat(4, 1fr);
     }
 }
 
